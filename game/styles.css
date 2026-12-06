@@ -1,0 +1,24 @@
+*{box-sizing:border-box}
+body{margin:0;background:#050914;color:#e8eefc;font-family:Verdana,Geneva,sans-serif}
+.layout{display:flex;gap:16px;max-width:1280px;margin:0 auto;padding:16px}
+.map-wrap{position:relative;flex:1}
+canvas{display:block;width:100%;height:auto;background:#071126;border:2px solid #2b4a7a;border-radius:14px}
+.banner{position:absolute;left:18px;bottom:18px;background:rgba(5,10,24,.86);border:1px solid #7fb2ff;border-radius:10px;padding:10px 14px;font-size:15px}
+.panel{width:320px;background:#0b1730;border:2px solid #2b4a7a;border-radius:14px;padding:18px}
+h1{margin:0;font-size:26px;letter-spacing:2px;color:#ffd76a}
+.sub{margin:6px 0 16px;color:#9db8e8}
+.meter{display:flex;justify-content:space-between;margin-top:12px;font-size:15px}
+.bar{height:14px;background:#16264a;border-radius:8px;overflow:hidden;margin-top:5px}
+.bar i{display:block;height:100%;width:100%;background:#57d977}
+.bar.hull i{background:#57b7ff}
+.stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:16px 0}
+.stats div{background:#101f42;border-radius:10px;padding:9px}
+.stats span{display:block;font-size:11px;color:#9db8e8}
+.stats strong{font-size:17px}
+.buttons{display:flex;gap:8px;flex-wrap:wrap}
+button{background:#1d3d78;color:#fff;border:1px solid #7fb2ff;border-radius:9px;padding:9px 11px;cursor:pointer;font-weight:bold}
+button:hover{background:#28509c}
+h2{font-size:16px;margin:18px 0 8px;color:#ffd76a}
+.log{margin:0;padding-left:22px;min-height:150px;font-size:13px;line-height:1.45}
+.log li{margin:5px 0}
+.help{color:#9db8e8;font-size:13px;line-height:1.5}

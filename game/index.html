@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starfall Survey</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="layout">
+  <section class="map-wrap">
+    <canvas id="map" width="920" height="620" aria-label="Star map"></canvas>
+    <div class="banner" id="banner">Chart all six sites before fuel or hull runs out.</div>
+  </section>
+  <aside class="panel">
+    <h1>STARFALL SURVEY</h1>
+    <p class="sub">Expedition log · sector K-7</p>
+    <div class="meter"><span>Fuel</span><strong id="fuelText">100</strong></div>
+    <div class="bar"><i id="fuelBar"></i></div>
+    <div class="meter"><span>Hull</span><strong id="hullText">100</strong></div>
+    <div class="bar hull"><i id="hullBar"></i></div>
+    <div class="stats">
+      <div><span>Sites charted</span><strong id="sitesText">0 / 6</strong></div>
+      <div><span>Artifacts</span><strong id="artText">0</strong></div>
+      <div><span>Clock</span><strong id="clockText">0:00</strong></div>
+    </div>
+    <div class="buttons">
+      <button id="scanBtn" type="button">Scan (Space)</button>
+      <button id="brakeBtn" type="button">Brake (B)</button>
+      <button id="restartBtn" type="button">Restart (R)</button>
+    </div>
+    <h2>Discovery log</h2>
+    <ol id="log" class="log"></ol>
+    <p class="help">Fly with WASD or arrow keys. Click the map to set a course. Scan before entering a marked hazard.</p>
+  </aside>
+</main>
+<script src="world.js"></script>
+<script src="ship.js"></script>
+<script src="log.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
